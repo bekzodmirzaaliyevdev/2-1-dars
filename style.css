@@ -1,0 +1,44 @@
+body {
+    background: #a5d3ea;
+    font-family: sans-serif;
+}
+
+.title {
+    color: rgb(70, 70, 224);
+    text-align: center;
+    text-decoration: underline;
+}
+
+div {
+    background: white;
+    width: 60%;
+    height: 70vh;
+    margin: 0 auto;
+    border-radius: 30px;
+    border: 3px solid rgb(108, 108, 243);
+    padding: 30px 20px;
+}
+
+.div__p {
+    text-align: center;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+li {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+li:nth-child(1) {
+    background: rgb(164, 164, 248);
+    border: 2px solid blue;
+}
+
+
+li:nth-child(2) {
+    background: rgb(248, 164, 164);
+    border: 2px solid red;
+}
+
